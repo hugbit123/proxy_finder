@@ -1,0 +1,18 @@
+# Python 编译缓存与运行产物
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境目录
+.venv/
+venv/
+env/
+
+# 运行脚本生成的临时代理筛选结果（免费代理时效短，不建议提交到仓库）
+https_*.txt
+
+# 编辑器与系统临时文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
